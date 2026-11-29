@@ -1,0 +1,73 @@
+{
+    "AD": {
+        "DNN": {
+            "hidden_layers": 3,
+            "hidden_units": 58,
+            "activation": "Tanh",
+            "learning_rate": 0.003,
+            "optimizer": "Adam",
+            "batch_size": 9
+        },
+        "CNN": {
+            "num_filters": 115,
+            "fc_units": 60,
+            "dropout": 0.17,
+            "num_conv_layers": 3,
+            "learning_rate": 0.0002,
+            "optimizer": "Adam",
+            "batch_size": 7
+        },
+        "CNN-LSTM": {
+            "num_filters": 114,
+            "lstm_hidden": 64,
+            "num_layers": 1,
+            "fc_units": 49,
+            "dropout": 0.43,
+            "num_conv_layers": 3,
+            "learning_rate": 0.0003,
+            "optimizer": "Adam",
+            "batch_size": 5
+        }
+    },
+    "AC": {
+        "DNN": {
+            "hidden_layers": 3,
+            "hidden_units": 100,
+            "activation": "Tanh",
+            "learning_rate": 0.000278,
+            "optimizer": "Adam",
+            "batch_size": 6
+        },
+        "CNN": {
+            "num_filters": 51,
+            "fc_units": 55,
+            "dropout": 0.1,
+            "num_conv_layers": 3,
+            "learning_rate": 0.0014,
+            "optimizer": "RMSprop",
+            "batch_size": 7
+        },
+        "CNN-LSTM": {
+            "num_filters": 71,
+            "lstm_hidden": 28,
+            "num_layers": 2,
+            "fc_units": 61,
+            "dropout": 0.384,
+            "num_conv_layers": 1,
+            "learning_rate": 0.00162,
+            "optimizer": "RMSprop",
+            "batch_size": 5
+        }
+    },
+    "FULL": {
+        "CNN": {
+            "num_filters": 124,
+            "fc_units": 43,
+            "dropout": 0.16,
+            "num_conv_layers": 3,
+            "learning_rate": 0.0011,
+            "optimizer": "Adam",
+            "batch_size": 9
+        }
+    }
+}
