@@ -10,5 +10,4 @@ scipy
 plotly
 ipython
 pyspark
-functools
-shutil
+joblib

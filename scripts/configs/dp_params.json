@@ -1,0 +1,17 @@
+{
+    "AD": {
+        "epsilon": 2,
+        "delta": 2e-6,
+        "max_grad_norm": 1
+    },
+    "AC": {
+        "epsilon": 3,
+        "delta": 2e-6,
+        "max_grad_norm": 1
+    },
+    "FULL": {
+        "epsilon": null,
+        "delta": null,
+        "max_grad_norm": null
+    }
+}
