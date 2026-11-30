@@ -34,9 +34,9 @@ A one-stage model (**FULL**: benign + 33 attacks) is also supported for comparis
 
 ## Requirements
  
-- Python **3.10+** (the code uses `str | Path` annotations) and **pandas 2.x**.
+- Python **3.10+**.
 - **Java 17+**, only for [`reduce.py`](scripts/data/reduce.py) (PySpark).
-- Python packages: `torch`, `numpy`, `pandas`, `scikit-learn`, `joblib`, `matplotlib`, `seaborn`, `pyspark`, `optuna`, `opacus` `scipy`, `plotly`, `ipython`.
+- Python packages: `torch`, `numpy`, `pandas`, `scikit-learn`, `joblib`, `matplotlib`, `seaborn`, `pyspark`, `optuna`, `opacus`, `scipy`, `plotly`, `ipython`.
 - A GPU is recommended but not required (`--cpu` forces CPU).
 ```bash
 pip install -r requirements.txt
@@ -74,7 +74,7 @@ pip install -r requirements.txt
 │       ├── best_params.json     # hyper-parameters per mode (AD / AC / FULL) and model
 │       └── dp_params.json       # DP settings
 │
-├── datasets/
+├── datasets/                    # generated (not included)
 │   ├── EquitativeDataset.csv
 │   ├── df_labels.csv
 │   ├── df_test.csv              # held-out test set
@@ -219,7 +219,7 @@ This produces the layout every other script expects:
    # Everything: AD, AC and the two-stage IDS, with figures
    python -m scripts.eval.evaluate --data-dir datasets --out-dir runs --seed 42 --aggregation GeomMedian --plots
    
-   # Only attack detection
+   # Only anomaly detection
    python -m scripts.eval.evaluate --data-dir datasets --out-dir runs --seed 42 --aggregation GeomMedian --tasks AD --plots
    
    # Evaluate the DP models and compare them with the non-DP ones
@@ -259,7 +259,7 @@ Finally, this project is the continuation of two studies:
 
 - Rodríguez, E.; Valls, P.; Otero, B.; Costa, J.J.; Verdú, J.; Pajuelo, M.A.; Canal, R. *Transfer-Learning-Based Intrusion Detection Framework in IoT Networks.* Sensors 2022, 22, 5621. https://doi.org/10.3390/s22155621.
   
-  An the GitHub repository is: https://github.com/polvalls9/Transfer-Learning-Based-Intrusion-Detection-in-5G-and-IoT-Networks<br>
+  And the GitHub repository is: https://github.com/polvalls9/Transfer-Learning-Based-Intrusion-Detection-in-5G-and-IoT-Networks<br>
 
 ## Author
 
